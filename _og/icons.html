@@ -1,0 +1,22 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Gerador de ícones</title>
+<!-- Abre com `npx serve .` em /_og/icons.html; window.renderIcons() devolve PNGs em data URL. -->
+<script>
+async function renderIcons() {
+  const svg = await (await fetch('../favicon.svg')).text();
+  const img = new Image();
+  img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+  await img.decode();
+  const out = {};
+  for (const [name, size, pad] of [['favicon-32.png', 32, 0], ['apple-touch-icon.png', 180, 18], ['icon-512.png', 512, 0]]) {
+    const c = document.createElement('canvas');
+    c.width = c.height = size;
+    const ctx = c.getContext('2d');
+    if (pad) { ctx.fillStyle = '#0a0b0f'; ctx.fillRect(0, 0, size, size); } // iOS não aceita transparência
+    ctx.drawImage(img, pad, pad, size - pad * 2, size - pad * 2);
+    out[name] = c.toDataURL('image/png');
+  }
+  return out;
+}
+</script>

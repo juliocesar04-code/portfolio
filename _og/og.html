@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Imagem de prévia (Open Graph)</title>
+<!-- Gerador da og.jpg. Rode `npx serve .`, abra /_og/og.html numa janela de 1200x630 e capture a tela. -->
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;600&display=block" rel="stylesheet">
+<style>
+:root{--mint:#2ef2c0;--coral:#ff4d2e;--pink:#ff2e88;--sun:#ffc531;--paper:#f3f0ea}
+*{box-sizing:border-box;margin:0}
+body{width:1200px;height:630px;overflow:hidden;position:relative;font-family:"Archivo",sans-serif;background:#07090c}
+.layer{position:absolute;inset:0}
+.d{background:radial-gradient(120% 90% at 30% 20%,#fffaf2,var(--paper) 60%,#e9e3d8)}
+.c{background:#07090c;clip-path:inset(0 0 0 50%)}
+.c::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(46,242,192,.07) 1px,transparent 1px) 0 0/100% 28px,linear-gradient(90deg,rgba(46,242,192,.07) 1px,transparent 1px) 0 0/28px 100%}
+.fig{position:absolute;left:591px;bottom:0;height:600px;aspect-ratio:650/1040;transform:translateX(-50%)}
+.fig img,.fig canvas{position:absolute;inset:0;width:100%;height:100%}
+.d .fig img{filter:saturate(1.12) contrast(1.04);-webkit-mask-image:linear-gradient(#000 85%,transparent)}
+.c canvas{-webkit-mask-image:linear-gradient(#000 85%,transparent);filter:drop-shadow(0 0 4px rgba(46,242,192,.45))}
+.paint{position:absolute;left:591px;bottom:-30px;height:640px;aspect-ratio:8/9;transform:translateX(-50%)}
+.word{position:absolute;top:58px;font-size:96px;line-height:.9;letter-spacing:-.02em;white-space:nowrap}
+.wl{left:56px;font-weight:900;font-stretch:125%;color:#14141a}
+.wr{right:56px;font-family:"JetBrains Mono",monospace;font-weight:600;font-size:80px;letter-spacing:-.04em;color:var(--mint);text-shadow:0 0 26px rgba(46,242,192,.55)}
+.bar{position:absolute;top:0;bottom:0;left:600px;width:3px;margin-left:-1.5px;background:linear-gradient(var(--pink),var(--coral) 40%,var(--mint) 60%);box-shadow:0 0 18px rgba(46,242,192,.5)}
+.card{position:absolute;left:48px;bottom:44px;padding:22px 28px;border-radius:24px;background:rgba(10,11,15,.88);border:1px solid rgba(255,255,255,.1);color:#f1f1f4}
+.card h1{font-size:44px;font-weight:800;font-stretch:112%;line-height:1.05}
+.card p{margin-top:8px;font-size:22px;color:#c9cad2}
+.tag{position:absolute;right:48px;bottom:52px;font:600 22px "JetBrains Mono",monospace;color:#04130e;background:var(--mint);padding:12px 20px;border-radius:999px;box-shadow:0 10px 30px -10px rgba(46,242,192,.7)}
+</style>
+</head>
+<body>
+<div class="layer d">
+  <svg class="paint" viewBox="0 0 800 900">
+    <defs>
+      <filter id="rough" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".028" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="34"/></filter>
+      <filter id="dry" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".9 .04" numOctaves="2" seed="2" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.4 1.6" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in" result="s"/><feDisplacementMap in="s" in2="n" scale="16"/></filter>
+      <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2e88"/><stop offset=".55" stop-color="#ff4d2e"/><stop offset="1" stop-color="#ffc531"/></linearGradient>
+    </defs>
+    <path filter="url(#rough)" fill="url(#g1)" d="M210 250C250 120 420 70 540 130s170 180 140 300-120 160-230 170-250-40-270-150 0-150 30-200z"/>
+    <path filter="url(#dry)" fill="#ffc531" d="M90 560c120-60 330-110 600-70l-8 46c-250-34-450 10-570 70z"/>
+    <path filter="url(#dry)" fill="#ff2e88" d="M120 330c40-90 120-150 210-170l6 26c-80 22-150 76-188 158z"/>
+    <g fill="#ff4d2e"><circle cx="150" cy="200" r="9"/><circle cx="180" cy="170" r="5"/><circle cx="120" cy="470" r="7"/></g>
+    <g fill="#2e6bff"><circle cx="96" cy="640" r="10"/></g>
+  </svg>
+  <div class="fig"><img id="photo" src="../julio.webp" alt=""></div>
+  <span class="word wl">design</span>
+</div>
+<div class="layer c">
+  <div class="fig"><canvas id="ascii"></canvas></div>
+  <span class="word wr">&lt;código/&gt;</span>
+</div>
+<div class="bar"></div>
+<div class="card"><h1>Júlio César Daronco</h1><p>Desenvolvedor web e designer · Porto Velho, RO</p></div>
+<span class="tag">Fiverr @devvjulio</span>
+<script>
+// Mesma ideia do site: lê os pixels da foto e desenha cada um como um caractere verde.
+const RAMP = ' .,:;-=+*cxoea0O#%@';
+async function drawAscii() {
+  await document.fonts.ready;
+  const img = document.getElementById('photo');
+  await img.decode();
+  const cv = document.getElementById('ascii'), fig = cv.parentElement;
+  const W = fig.clientWidth, H = fig.clientHeight, fs = 9, cw = fs * .6, ch = fs * 1.05;
+  cv.width = W * 2; cv.height = H * 2;
+  const cols = Math.floor(W / cw), rows = Math.floor(H / ch);
+  const o = document.createElement('canvas'); o.width = cols; o.height = rows;
+  const oc = o.getContext('2d'); oc.drawImage(img, 0, 0, cols, rows);
+  const d = oc.getImageData(0, 0, cols, rows).data;
+  let mn = 1, mx = 0; const L = [];
+  for (let i = 0; i < cols * rows; i++) { const l = (.2126 * d[i*4] + .7152 * d[i*4+1] + .0722 * d[i*4+2]) / 255; L[i] = l; if (d[i*4+3] > 70) { mn = Math.min(mn, l); mx = Math.max(mx, l) } }
+  const ctx = cv.getContext('2d'); ctx.font = `500 ${fs * 2}px "JetBrains Mono"`; ctx.textBaseline = 'top';
+  for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
+    const i = r * cols + c; if (d[i*4+3] <= 70) continue;
+    const l = Math.pow((L[i] - mn) / Math.max(.05, mx - mn), .75);
+    ctx.fillStyle = l > .84 ? '#e9fff8' : `rgba(46,242,192,${(.42 + .58 * l).toFixed(2)})`;
+    ctx.fillText(RAMP[Math.max(2, Math.round((.18 + .82 * l) * (RAMP.length - 1)))], c * cw * 2, r * ch * 2);
+  }
+  document.body.dataset.ready = '1';
+}
+drawAscii();
+</script>
+</body>
+</html>

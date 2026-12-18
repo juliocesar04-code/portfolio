@@ -7,6 +7,10 @@ Portfólio pessoal de desenvolvedor web e designer. Site estático em um único 
 - `index.html`: o site inteiro. Cada seção tem seu próprio `<style>` logo antes do HTML dela, e o único `<script>` fica no fim do `<body>`.
 - `julio.webp`: foto recortada (fundo transparente, 650 × 1040).
 - `cazanotto.webp`: print do sistema da Cazanotto com dados de clientes ocultos.
+- `og.jpg` (1200 × 630): prévia do link no WhatsApp/LinkedIn. Gerada a partir de `_og/og.html`: com `npx serve .` rodando, abra `/_og/og.html` numa janela de 1200 × 630 e capture a tela.
+- `favicon.svg` (monograma JD em traços) e os PNG `favicon-32.png` e `apple-touch-icon.png`, gerados por `_og/icons.html` (`renderIcons()`).
+- `robots.txt` e `sitemap.xml`. Se o site ganhar domínio próprio, troque o endereço neles, no `canonical`, nas `og:` e no JSON-LD do `<head>`.
+- `_og/` não vai para o ar (está no `.vercelignore`).
 
 ## Como a abertura funciona
 

@@ -3,4 +3,6 @@
 CLAUDE.md
 README.md
 prints/
+_og/
 .vercelignore
+.gitignore
