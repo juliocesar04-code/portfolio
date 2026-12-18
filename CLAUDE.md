@@ -10,6 +10,7 @@ Portfólio pessoal de desenvolvedor web e designer. Site estático em um único 
 - `og.jpg` (1200 × 630): prévia do link no WhatsApp/LinkedIn. Gerada a partir de `_og/og.html`: com `npx serve .` rodando, abra `/_og/og.html` numa janela de 1200 × 630 e capture a tela.
 - `favicon.svg` (monograma JD em traços) e os PNG `favicon-32.png` e `apple-touch-icon.png`, gerados por `_og/icons.html` (`renderIcons()`).
 - `robots.txt` e `sitemap.xml`. Se o site ganhar domínio próprio, troque o endereço neles, no `canonical`, nas `og:` e no JSON-LD do `<head>`.
+- `404.html`: página de erro no mesmo estilo da abertura. A Vercel serve ela sozinha em qualquer rota inexistente; por isso todo caminho nela começa com `/`. Textos no objeto `T` dela, nas duas línguas.
 - `_og/` não vai para o ar (está no `.vercelignore`).
 
 ## Como a abertura funciona

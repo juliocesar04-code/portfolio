@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página não encontrada | Júlio Daronco</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a0b0f">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<!-- Página de erro da Vercel: servida em qualquer rota que não existe, por isso todo caminho começa com "/". -->
+<style>
+:root{color-scheme:dark;--bg:#0a0b0f;--ink:#f1f1f4;--mute:#9a9ca8;--mint:#2ef2c0;--coral:#ff4d2e;--pink:#ff2e88;--sun:#ffc531;--paper:#f3f0ea;--sans:"Archivo",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;--ease:cubic-bezier(.16,1,.3,1);--x:50%}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);overflow:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+
+/* Topo: mesma pílula do logo e botão de idioma do site. */
+.top{position:fixed;inset:16px 16px auto;display:flex;justify-content:space-between;z-index:5}
+.pill{display:flex;align-items:center;gap:10px;padding:6px 16px 6px 6px;border-radius:999px;background:rgba(10,11,15,.82);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(10px);text-decoration:none;font-weight:800;font-stretch:112%;font-size:17px}
+.pill img{width:36px;height:36px}
+.lang{width:48px;height:48px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:#f1f1f4;color:#0a0b0f;font:800 14px var(--sans);cursor:pointer;transition:transform .2s var(--ease)}
+.lang:active{transform:scale(.94)}
+
+/* Palco dividido: a camada de código fica por cima, recortada a partir de --x. */
+.stage{position:fixed;inset:0;touch-action:pan-y}
+.layer{position:absolute;inset:0;display:grid;place-items:center;padding-bottom:34svh}
+.d{background:radial-gradient(120% 90% at 30% 20%,#fffaf2,var(--paper) 60%,#e9e3d8)}
+.c{background:#07090c;clip-path:inset(0 0 0 var(--x));transition:clip-path .5s var(--ease)}
+.c::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(46,242,192,.07) 1px,transparent 1px) 0 0/100% 28px,linear-gradient(90deg,rgba(46,242,192,.07) 1px,transparent 1px) 0 0/28px 100%}
+.num{position:relative;line-height:.8;white-space:nowrap;user-select:none}
+.d .num{font-weight:900;font-stretch:125%;font-size:clamp(110px,min(31vw,38svh),400px);letter-spacing:-.04em;color:#14141a}
+.c .num{font:600 clamp(100px,min(28vw,34svh),360px) var(--mono);letter-spacing:-.06em;color:var(--mint);text-shadow:0 0 40px rgba(46,242,192,.5)}
+.blob{position:absolute;width:min(70vw,620px);left:50%;top:44%;transform:translate(-62%,-50%)}
+.bar{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:linear-gradient(var(--pink),var(--coral) 40%,var(--mint) 60%);box-shadow:0 0 18px rgba(46,242,192,.5);transition:left .5s var(--ease);pointer-events:none}
+
+/* Cartão com a explicação e as saídas. */
+.card{position:fixed;left:50%;bottom:clamp(16px,4svh,40px);transform:translateX(-50%);width:min(560px,calc(100% - 32px));padding:clamp(20px,3vw,28px);border-radius:24px;background:rgba(10,11,15,.9);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(14px);box-shadow:0 30px 80px -30px rgba(0,0,0,.8);z-index:4}
+.k{font:13px var(--mono);color:var(--mint)}
+h1{margin-top:8px;font-size:clamp(28px,4.4vw,40px);font-weight:800;font-stretch:112%;line-height:1.05}
+.card p{margin-top:10px;color:#c9cad2;line-height:1.55}
+.term{margin-top:16px;padding:12px 14px;border-radius:12px;background:#000;font:13px/1.7 var(--mono);color:var(--mute);overflow-wrap:anywhere}
+.term b{color:var(--mint);font-weight:400}
+.term .err{color:#ff7a63}
+.go{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .2s var(--ease),box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.97);transition-duration:.08s}
+.p1{background:linear-gradient(90deg,var(--coral),var(--pink));color:#fff;box-shadow:0 10px 30px -12px rgba(255,46,136,.8)}
+.p2{background:var(--mint);color:#04130e}
+[data-i]{transition:opacity .16s}
+.lswap [data-i]{opacity:0}
+
+@media(max-width:560px){.layer{padding-bottom:42svh}.blob{top:30%}.d .num{font-size:38vw}.c .num{font-size:34vw}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="pill" href="/" data-ia="aLogo" aria-label="Júlio Daronco, início"><img src="/favicon.svg" alt="" width="36" height="36">Júlio Daronco</a>
+  <button class="lang" id="lang" type="button" data-ia="aLang" aria-label="Ver em inglês">EN</button>
+</header>
+
+<div class="stage" id="stage" aria-hidden="true">
+  <div class="layer d">
+    <svg class="blob" viewBox="0 0 800 700">
+      <defs>
+        <filter id="rough" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".028" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="34"/></filter>
+        <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2e88"/><stop offset=".55" stop-color="#ff4d2e"/><stop offset="1" stop-color="#ffc531"/></linearGradient>
+      </defs>
+      <path filter="url(#rough)" fill="url(#g1)" opacity=".9" d="M210 180C250 60 420 20 540 80s170 170 140 280-120 150-230 160-250-40-270-140 0-150 30-200z"/>
+      <g fill="#ff4d2e"><circle cx="120" cy="140" r="10"/><circle cx="160" cy="100" r="6"/></g>
+      <circle cx="700" cy="600" r="12" fill="#2e6bff"/>
+    </svg>
+    <span class="num">404</span>
+  </div>
+  <div class="layer c" id="code"><span class="num">404</span></div>
+  <div class="bar"></div>
+</div>
+
+<main class="card">
+  <span class="k" data-i="k">~/erro 404</span>
+  <h1 data-i="h">Essa página não existe.</h1>
+  <p data-i="p">O link pode estar errado ou a página mudou de lugar. O resto do site continua aqui.</p>
+  <div class="term" aria-hidden="true"><b>$</b> cd <span id="path">/</span><br><span class="err" data-i="err">erro: caminho não encontrado</span><br><b>$</b> cd ~</div>
+  <nav class="go" data-ia="aNav" aria-label="Para onde ir">
+    <a class="btn p1" href="/" data-i="b1">Voltar ao início</a>
+    <a class="btn p2" href="/#projetos" data-i="b2">Ver projetos</a>
+  </nav>
+</main>
+
+<script>
+const T={
+  pt:{title:'Página não encontrada | Júlio Daronco',k:'~/erro 404',h:'Essa página não existe.',p:'O link pode estar errado ou a página mudou de lugar. O resto do site continua aqui.',err:'erro: caminho não encontrado',b1:'Voltar ao início',b2:'Ver projetos',aLogo:'Júlio Daronco, início',aLang:'Ver em inglês',aNav:'Para onde ir',btn:'EN',html:'pt-BR'},
+  en:{title:'Page not found | Júlio Daronco',k:'~/error 404',h:"This page doesn't exist.",p:'The link may be wrong or the page has moved. The rest of the site is still here.',err:'error: no such path',b1:'Back to home',b2:'See projects',aLogo:'Júlio Daronco, home',aLang:'Ver em português',aNav:'Where to go',btn:'PT',html:'en'}
+};
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const root=document.documentElement;
+
+// Mesma chave de idioma do site: quem navegava em inglês cai na 404 em inglês.
+let lang=localStorage.getItem('jd-lang')||(navigator.language.startsWith('pt')?'pt':'en');
+function setLang(l){
+  lang=l;const t=T[l];
+  root.lang=t.html;document.title=t.title;
+  document.querySelectorAll('[data-i]').forEach(e=>{e.textContent=t[e.dataset.i]});
+  document.querySelectorAll('[data-ia]').forEach(e=>e.setAttribute('aria-label',t[e.dataset.ia]));
+  document.getElementById('lang').textContent=t.btn;
+  try{localStorage.setItem('jd-lang',l)}catch(e){}
+}
+setLang(lang==='en'?'en':'pt');
+document.getElementById('lang').addEventListener('click',()=>{
+  const next=lang==='pt'?'en':'pt';
+  if(reduce){setLang(next);return}
+  root.classList.add('lswap');
+  setTimeout(()=>{setLang(next);requestAnimationFrame(()=>root.classList.remove('lswap'))},160);
+});
+
+// Mostra o endereço que a pessoa tentou abrir. textContent, nunca innerHTML: o caminho vem da URL.
+const MAX_PATH=60;
+let path=location.pathname;
+try{path=decodeURIComponent(path)}catch(e){}
+document.getElementById('path').textContent=path.length>MAX_PATH?path.slice(0,MAX_PATH)+'…':path;
+
+// Divisória: segue o mouse; no toque, acompanha o dedo. Limitada para os dois lados sempre aparecerem.
+const MIN_X=8,MAX_X=92;
+const setX=clientX=>{const p=Math.min(MAX_X,Math.max(MIN_X,clientX/innerWidth*100));root.style.setProperty('--x',p+'%')};
+if(!reduce){
+  addEventListener('pointermove',e=>setX(e.clientX),{passive:true});
+  addEventListener('pointerleave',()=>root.style.setProperty('--x','50%'));
+}
+</script>
+</body>
+</html>
