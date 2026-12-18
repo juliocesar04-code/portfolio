@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Júlio Daronco | Desenvolvedor web e designer</title>
+<meta name="claude:search" content="Portfólio pessoal de um desenvolvedor web e designer. A abertura divide a foto dele em dois lados, um colorido com manchas de tinta e outro desenhado em caracteres de código neon, e a divisão segue o mouse ou o dedo. Depois vêm projetos, forma de trabalho, sobre, habilidades e contato, em português e inglês. Parecido com portfólios de designer e programador, estilo split face.">
+<meta name="description" content="Desenvolvedor web e designer em Porto Velho, RO. Sistemas que funcionam e interfaces que dá vontade de usar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0b0f;--bg2:#111319;--line:#23262f;--ink:#f1f1f4;--mute:#9a9ca8;--mint:#2ef2c0;--coral:#ff4d2e;--pink:#ff2e88;--sun:#ffc531;--blue:#2e6bff;--paper:#f3f0ea;--sans:"Archivo",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{margin:0;line-height:1.05;font-stretch:112%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--mint);outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px clamp(12px,3vw,28px);pointer-events:none}
+.top>*{pointer-events:auto}
+.glass{background:rgba(10,11,15,.84);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.09);border-radius:999px}
+.logo{display:flex;align-items:center;gap:10px;padding:8px 16px 8px 8px;text-decoration:none;font-weight:700;font-stretch:110%}
+.logo i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--coral),var(--pink) 50%,var(--mint) 50%);font:700 12px var(--mono);font-style:normal;color:#0a0b0f}
+.links{display:flex;align-items:center;gap:4px;padding:5px}
+.links a{padding:8px 14px;border-radius:999px;text-decoration:none;font-size:15px;color:#d7d8de}
+.links a:hover{background:rgba(255,255,255,.08);color:#fff}
+.lang{border:0;background:var(--ink);color:var(--bg);font-weight:700;font-size:13px;padding:8px 14px;border-radius:999px;min-height:36px}
+@media(max-width:760px){.links a{display:none}.links{padding:4px}}
+</style>
+<header class="top">
+  <a class="logo glass" href="#hero" data-ia="aLogo" aria-label="Júlio Daronco, início"><i>JD</i><span>Júlio Daronco</span></a>
+  <nav class="links glass" data-ia="aNav" aria-label="Principal">
+    <a href="#projetos" data-i="nProj">Projetos</a>
+    <a href="#sobre" data-i="nSobre">Sobre</a>
+    <a href="#contato" data-i="nCont">Contato</a>
+    <button class="lang" id="lang" data-ia="aLang" aria-label="Ver em inglês">EN</button>
+  </nav>
+</header>
+<main>
+
+<style>
+#hero{position:relative;background:var(--bg)}
+.stage{position:relative;height:100svh;min-height:600px;overflow:hidden;cursor:ew-resize;user-select:none;-webkit-user-select:none}
+.layer{position:absolute;inset:0}
+.d{background:radial-gradient(120% 90% at 30% 20%,#fffaf2,var(--paper) 60%,#e9e3d8)}
+.c{background:#07090c;clip-path:inset(0 0 0 100%)}
+.c::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(46,242,192,.06) 1px,transparent 1px) 0 0/100% 32px,linear-gradient(90deg,rgba(46,242,192,.06) 1px,transparent 1px) 0 0/32px 100%;mask-image:radial-gradient(90% 80% at 50% 45%,#000 30%,transparent)}
+.fig{position:absolute;left:50%;bottom:0;height:min(90%,980px);aspect-ratio:650/1040;transform:translateX(-50%)}
+.fig img,.fig canvas{position:absolute;inset:0;width:100%;height:100%}
+.c .fig canvas{-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
+@media(hover:hover){.c .fig canvas{filter:drop-shadow(0 0 5px rgba(46,242,192,.45))}}
+.c .fig .fb{display:none;filter:grayscale(1) sepia(1) hue-rotate(115deg) saturate(4) brightness(.85) contrast(1.2);-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
+.c .fig.nf .fb{display:block}.c .fig.nf canvas{display:none}
+.d .fig img{filter:saturate(1.12) contrast(1.04);-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
+.paint{position:absolute;left:50%;bottom:-4%;height:min(104%,1100px);aspect-ratio:8/9;transform:translateX(-50%)}
+.paint .drift{animation:drift 14s ease-in-out infinite alternate;transform-origin:center}
+@keyframes drift{to{transform:translate(8px,-10px) rotate(1.5deg) scale(1.02)}}
+.word{position:absolute;top:34%;font-weight:900;font-size:clamp(44px,8vw,140px);line-height:.9;letter-spacing:-.02em;white-space:nowrap;pointer-events:none}
+.wl{left:clamp(16px,5vw,80px)}
+.wr{right:clamp(16px,5vw,80px)}
+.d .wl{color:#14141a;font-stretch:125%}
+.d .wr{font-stretch:125%;background:linear-gradient(100deg,var(--coral),var(--pink) 45%,var(--sun));-webkit-background-clip:text;background-clip:text;color:transparent}
+.c .word{font-family:var(--mono);font-weight:600;font-size:clamp(36px,6.5vw,116px);letter-spacing:-.04em}
+.c .wl{color:transparent;-webkit-text-stroke:1.5px var(--mint)}
+.c .wr{color:var(--mint);text-shadow:0 0 28px rgba(46,242,192,.55)}
+.c .wr::after{content:"_";animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.sub{position:absolute;top:calc(34% + clamp(48px,8.2vw,142px));max-width:300px;font-size:16px;line-height:1.45;pointer-events:none}
+.sl{left:clamp(16px,5vw,80px)}
+.sr{right:clamp(16px,5vw,80px);text-align:right}
+.d .sub{color:#3a3a44}
+.c .sub{color:#9ff7df;font:14px/1.6 var(--mono)}
+.sw{position:absolute;left:clamp(16px,5vw,80px);top:24%;display:flex;gap:8px}
+.sw span{width:26px;height:26px;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.pen{position:absolute;right:6%;top:17%;width:min(22vw,260px)}
+.snip{position:absolute;left:clamp(16px,5vw,80px);top:21%;font:13px/1.7 var(--mono);color:#7fa79b;white-space:pre}
+.snip b{color:var(--mint);font-weight:600}.snip em{color:#ffd479;font-style:normal}
+.bar{position:absolute;top:0;bottom:0;left:100%;width:2px;margin-left:-1px;background:linear-gradient(var(--pink),var(--coral) 40%,var(--mint) 60%);box-shadow:0 0 18px rgba(46,242,192,.5);z-index:5;pointer-events:none}
+.knob{position:absolute;top:50%;left:50%;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:#0a0b0f;border:2px solid var(--mint);display:grid;place-items:center;color:var(--mint);font:600 16px var(--mono);pointer-events:auto;touch-action:none;cursor:grab;box-shadow:0 0 0 6px rgba(46,242,192,.12)}
+.hint{position:absolute;left:50%;top:calc(50% + 40px);transform:translateX(-50%);white-space:nowrap;font:12px var(--mono);color:var(--mint);background:#0a0b0f;padding:4px 10px;border-radius:999px;transition:opacity .4s}
+.intro{position:absolute;left:0;right:0;bottom:0;z-index:6;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;padding:0 clamp(16px,3vw,28px) clamp(18px,3vw,28px);pointer-events:none}
+.intro>*{pointer-events:auto}
+.card{padding:16px 22px;border-radius:20px}
+.card h1{font-size:clamp(22px,2.4vw,30px);font-weight:800}
+.card p{margin:4px 0 0;color:#c9cad2;font-size:15px}
+.live{display:inline-flex;align-items:center;gap:8px;margin-top:10px;font:13px var(--mono);color:var(--mint)}
+.live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 rgba(46,242,192,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(46,242,192,0)}}
+.ctas{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;border:0;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.b1{background:linear-gradient(100deg,var(--coral),var(--pink));color:#fff;box-shadow:0 10px 30px -8px rgba(255,46,136,.6)}
+.b2{background:var(--mint);color:#04130e;box-shadow:0 10px 30px -10px rgba(46,242,192,.7)}
+@media(max-width:760px){
+  .stage{height:74svh;min-height:500px}
+  .fig{height:74%}
+  .paint{height:84%}
+  .word{top:92px}
+  .wr{top:150px}
+  .sub,.sw,.pen,.snip{display:none}
+  .intro{position:static;flex-direction:column;align-items:stretch;padding:16px 16px 0}
+  .card{border-radius:18px}
+  .ctas .btn{flex:1}
+}
+@media(min-width:761px) and (max-width:1100px){.pen,.snip,.sub{display:none}}
+</style>
+<section id="hero" data-ia="aHero" aria-label="Apresentação">
+  <div class="stage" id="stage">
+    <div class="layer d" aria-hidden="true">
+      <svg class="paint" viewBox="0 0 800 900">
+        <defs>
+          <filter id="rough" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".028" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="34"/></filter>
+          <filter id="dry" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".9 .04" numOctaves="2" seed="2" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.4 1.6" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in" result="s"/><feDisplacementMap in="s" in2="n" scale="16"/></filter>
+          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2e88"/><stop offset=".55" stop-color="#ff4d2e"/><stop offset="1" stop-color="#ffc531"/></linearGradient>
+          <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2e6bff"/><stop offset="1" stop-color="#7b5cff"/></linearGradient>
+        </defs>
+        <g class="drift">
+          <path filter="url(#rough)" fill="url(#g1)" d="M210 250C250 120 420 70 540 130s170 180 140 300-120 160-230 170-250-40-270-150 0-150 30-200z"/>
+          <path filter="url(#dry)" fill="#ffc531" d="M90 560c120-60 330-110 600-70l-8 46c-250-34-450 10-570 70z"/>
+          <path filter="url(#rough)" fill="url(#g2)" opacity=".92" d="M600 520c60-20 130 10 140 70s-40 110-100 110-100-40-100-90 20-75 60-90z"/>
+          <path filter="url(#dry)" fill="#ff2e88" d="M120 330c40-90 120-150 210-170l6 26c-80 22-150 76-188 158z"/>
+          <g fill="#ff4d2e"><circle cx="150" cy="200" r="9"/><circle cx="180" cy="170" r="5"/><circle cx="660" cy="240" r="12"/><circle cx="690" cy="280" r="6"/><circle cx="120" cy="470" r="7"/></g>
+          <g fill="#2e6bff"><circle cx="710" cy="420" r="8"/><circle cx="96" cy="640" r="10"/><circle cx="640" cy="170" r="5"/></g>
+          <g fill="#14141a"><circle cx="230" cy="140" r="3"/><circle cx="600" cy="110" r="4"/><circle cx="740" cy="520" r="3"/></g>
+        </g>
+      </svg>
+      <div class="sw"><span style="background:#ff4d2e"></span><span style="background:#ff2e88"></span><span style="background:#ffc531"></span><span style="background:#2e6bff"></span><span style="background:#14141a"></span></div>
+      <svg class="pen" viewBox="0 0 260 150" fill="none"><path d="M10 120C60 10 150 10 250 70" stroke="#14141a" stroke-width="2.5"/><path d="M10 120L60 40M250 70L190 20" stroke="#2e6bff" stroke-width="1.5"/><g fill="#fff" stroke="#2e6bff" stroke-width="2"><rect x="4" y="114" width="12" height="12"/><rect x="244" y="64" width="12" height="12"/></g><g fill="#2e6bff"><circle cx="60" cy="40" r="5"/><circle cx="190" cy="20" r="5"/></g></svg>
+      <div class="fig"><img id="photo" src="julio.webp" alt="" width="650" height="1040" decoding="async" fetchpriority="high"></div>
+      <span class="word wl">design</span>
+      <span class="word wr">&lt;código/&gt;</span>
+      <p class="sub sl" data-i="dSub">Interfaces com cara de marca, que dá vontade de usar.</p>
+      <p class="sub sr" data-i="cSub">Sistemas que funcionam de verdade, do banco de dados ao deploy.</p>
+    </div>
+    <div class="layer c" id="codeL" aria-hidden="true">
+      <div class="snip"><b>const</b> julio = {
+  stack: [<em>"React"</em>, <em>"TypeScript"</em>, <em>"Python"</em>],
+  base: <em>"Porto Velho, RO"</em>,
+  status: <em>"<span data-i="snipStatus">aceitando projetos</span>"</em>,
+};</div>
+      <div class="fig"><img class="fb" src="julio.webp" alt="" width="650" height="1040"><canvas id="ascii"></canvas></div>
+      <span class="word wl">design</span>
+      <span class="word wr">&lt;código/&gt;</span>
+      <p class="sub sl" data-i="dSub">Interfaces com cara de marca, que dá vontade de usar.</p>
+      <p class="sub sr" data-i="cSub">Sistemas que funcionam de verdade, do banco de dados ao deploy.</p>
+    </div>
+    <div class="bar" id="bar"><button class="knob" id="knob" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" data-ia="aKnob" aria-label="Divisão entre design e código">‹›</button><span class="hint" id="hint" data-i="hint">passe o mouse</span></div>
+  </div>
+  <div class="intro">
+    <div class="card glass">
+      <h1>Júlio César Daronco</h1>
+      <p><span data-i="role">Desenvolvedor web e designer</span> · Porto Velho, RO</p>
+      <span class="live" data-i="status">Aceitando projetos</span>
+    </div>
+    <div class="ctas">
+      <a class="btn b1" href="#projetos" data-i="cta1">Ver projetos</a>
+      <a class="btn b2" href="#contato" data-i="cta2">Falar comigo</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.sec{padding:clamp(72px,10vw,140px) 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(36px,5vw,64px)}
+.head h2{font-size:clamp(36px,5.4vw,72px);font-weight:900;font-stretch:120%;letter-spacing:-.02em}
+.head p{max-width:420px;margin:0;color:var(--mute);font-size:17px}
+.k{font:13px var(--mono);color:var(--mint);display:block;margin-bottom:14px}
+.proj{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(28px,4vw,48px) 0;border-top:1px solid var(--line)}
+.proj:nth-of-type(even){grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}
+.proj:nth-of-type(even) .shot{order:2}
+.shot{position:relative;border-radius:22px;padding:clamp(14px,2.4vw,28px);background:var(--tone);overflow:hidden;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.shot:hover{transform:scale(1.015) rotate(-.4deg)}
+.shot::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at var(--mx,70%) var(--my,20%),rgba(255,255,255,.22),transparent 70%);pointer-events:none}
+.shot:has(.ill){padding-bottom:clamp(40px,4.5vw,48px)}
+.ill{position:absolute;right:12px;bottom:8px;font:12px var(--mono);color:#fff;background:rgba(0,0,0,.5);padding:2px 8px;border-radius:999px}
+.info h3{font-size:clamp(30px,3.6vw,48px);font-weight:900;font-stretch:118%;margin:6px 0 12px}
+.info .lead{font-size:19px;line-height:1.45;margin:0 0 14px;color:#fff}
+.info .desc{color:var(--mute);margin:0 0 18px}
+.feat{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:8px}
+.feat li{display:flex;gap:10px;font-size:15px;color:#d9dae0}
+.feat li::before{content:"→";color:var(--mint);font-family:var(--mono)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tags span{font:13px var(--mono);padding:6px 12px;border-radius:999px;background:#171a21;border:1px solid var(--line);color:#c6c8d0}
+.kick{font:13px var(--mono);color:var(--mute)}
+.lock{font:13px var(--mono);color:var(--mute);display:inline-flex;gap:8px;align-items:center}
+.go{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--mint);text-decoration:none;min-height:44px;border-bottom:2px solid transparent}
+.go:hover{border-color:var(--mint)}
+@media(max-width:860px){.proj,.proj:nth-of-type(even){grid-template-columns:minmax(0,1fr)}.proj:nth-of-type(even) .shot{order:0}}
+</style>
+<section class="sec" id="projetos">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="k">~/projetos</span><h2 data-i="pTitle">Coisa real, rodando.</h2></div>
+      <p data-i="pSub">Sistemas feitos para negócios de verdade, do primeiro rascunho ao deploy.</p>
+    </div>
+    <div class="list">
+
+<style>
+.browser{border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.bbar{display:flex;align-items:center;gap:6px;padding:10px 12px;background:#efeae3}
+.bbar i{width:10px;height:10px;border-radius:50%;background:#d6cfc5}
+.bbar span{margin-left:10px;flex:1;max-width:260px;height:20px;border-radius:6px;background:#fff;font:11px/20px var(--mono);color:#8a7f72;padding:0 8px;overflow:hidden}
+</style>
+      <article class="proj">
+        <div class="shot" style="--tone:linear-gradient(140deg,#8a5a35,#c99a6b)">
+          <div class="browser"><div class="bbar"><i></i><i></i><i></i><span>cazanotto · orçamentos</span></div><img src="cazanotto.webp" alt="Tela de orçamentos do sistema da Cazanotto, com os nomes dos clientes ocultos" loading="lazy" width="1568" height="744"></div>
+        </div>
+        <div class="info">
+          <span class="kick" data-i="p1k">Sistema comercial · Em produção</span>
+          <h3>Cazanotto</h3>
+          <p class="lead" data-i="p1l">O dia a dia de uma loja de cortinas e persianas sob medida, num sistema só.</p>
+          <p class="desc" data-i="p1d">A Cazanotto, de João Pessoa, montava orçamento na mão e acompanhava pedido em planilha. Agora o vendedor calcula o orçamento pelas medidas na frente do cliente, e o pedido segue no sistema até a instalação.</p>
+          <ul class="feat"><li data-i="p1a">Orçamento calculado por medida e produto</li><li data-i="p1b">Cadastro e histórico de clientes</li><li data-i="p1c">Funil, agenda e indicadores</li><li data-i="p1e">Pedidos do aprovado até a instalação</li></ul>
+          <div class="tags"><span>Web app</span><span>Vercel</span></div>
+          <span class="lock" data-i="priv">🔒 Sistema privado do cliente</span>
+        </div>
+      </article>
+
+<style>
+.duo{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:14px;align-items:end}
+.phone{background:#0b141a;border-radius:24px;padding:14px 12px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);border:6px solid #1b1f24}
+.chat{display:grid;gap:8px;font-size:13px;line-height:1.4}
+.msg{max-width:88%;padding:8px 10px;border-radius:10px;color:#e9edef}
+.me{justify-self:end;background:#005c4b;border-top-right-radius:2px}
+.bot{background:#202c33;border-top-left-radius:2px}
+.msg small{display:block;text-align:right;font-size:10px;color:#9aa9b0;margin-top:2px}
+.dash{background:#fff;border-radius:16px;padding:16px;color:#16181d;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.dash b{font-size:13px;color:#6b7280;font-weight:600}
+.dash strong{display:block;font-size:24px;font-weight:800;margin:2px 0 12px}
+.cats{display:grid;gap:8px}
+.cat{display:grid;grid-template-columns:76px minmax(0,1fr);align-items:center;gap:8px;font-size:12px;color:#4b5563}
+.cat div{height:10px;border-radius:5px;background:#eef0f3;overflow:hidden}
+.cat div i{display:block;height:100%;border-radius:5px;background:#16a34a}
+@media(max-width:480px){.duo{grid-template-columns:minmax(0,1fr)}.dash{display:none}}
+</style>
+      <article class="proj">
+        <div class="shot" style="--tone:linear-gradient(140deg,#0f5132,#22c55e)">
+          <div class="duo">
+            <div class="phone"><div class="chat">
+              <div class="msg me" data-i="m1">gastei 42 no mercado</div>
+              <div class="msg bot" data-i="m2">Anotado ✅ R$ 42,00 em Mercado. Você já usou 61% do orçamento de alimentação deste mês.</div>
+              <div class="msg me" data-i="m3">posso comprar um tênis de 600?</div>
+              <div class="msg bot" data-i="m4">Dá, mas parcelado em 3x fica mais leve com as contas que vencem dia 10. Quer que eu explique?</div>
+            </div></div>
+            <div class="dash"><b data-i="dMes">Gastos do mês</b><strong>R$ 2.348,90</strong>
+              <div class="cats">
+                <div class="cat"><span data-i="c1">Mercado</span><div><i style="width:78%"></i></div></div>
+                <div class="cat"><span data-i="c2">Transporte</span><div><i style="width:52%"></i></div></div>
+                <div class="cat"><span data-i="c3">Lazer</span><div><i style="width:34%"></i></div></div>
+                <div class="cat"><span data-i="c4">Contas</span><div><i style="width:66%"></i></div></div>
+              </div>
+            </div>
+          </div>
+          <span class="ill" data-i="ill">ilustração da interface</span>
+        </div>
+        <div class="info">
+          <span class="kick" data-i="p2k">Produto próprio · SaaS</span>
+          <h3>Meu Tesoureiro</h3>
+          <p class="lead" data-i="p2l">Controle de gastos pelo WhatsApp, com um painel pra ver pra onde o dinheiro vai.</p>
+          <p class="desc" data-i="p2d">Você manda uma mensagem com o gasto e ele anota. No painel aparecem os gráficos. E antes de uma compra dá pra perguntar se vale a pena: a IA olha sua renda e seus gastos e diz se compensa comprar, parcelar e em quantas vezes.</p>
+          <ul class="feat"><li data-i="p2a">Registro de gastos por mensagem</li><li data-i="p2b">Painel web com gráficos</li><li data-i="p2c">IA que aconselha compras</li><li data-i="p2e">Assinaturas com Stripe</li></ul>
+          <div class="tags"><span>WhatsApp</span><span>Gemini API</span><span>Stripe</span><span>Vercel</span></div>
+          <a class="go" href="https://meutesoureiroapp.com.br" target="_blank" rel="noopener">meutesoureiroapp.com.br ↗</a>
+        </div>
+      </article>
+
+<style>
+.fin{background:#121218;border-radius:16px;padding:16px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);color:#e8e8ee}
+.fin header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+.fin header b{font-size:15px}
+.xl{font:600 11px var(--mono);background:#1f7a46;color:#fff;padding:6px 10px;border-radius:8px;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.chips span{font-size:11px;padding:5px 10px;border-radius:999px;background:#1d1d26;color:#b9b9c6}
+.chips span:first-child{background:#ffc531;color:#1a1400;font-weight:700}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:9px 0;border-top:1px solid #23232d;font-size:12.5px}
+.row em{font-style:normal;color:#ff8a8a;font-family:var(--mono)}
+.row em.in{color:#6ee7a8}
+.ok{font:10px var(--mono);color:#6ee7a8;background:#10291c;padding:3px 7px;border-radius:6px;white-space:nowrap}
+</style>
+      <article class="proj">
+        <div class="shot" style="--tone:linear-gradient(140deg,#3b2a00,#e0a400)">
+          <div class="fin">
+            <header><b data-i="fT">Eventos · Sessão Calourada</b><span class="xl" data-i="fX">Exportar Excel</span></header>
+            <div class="chips"><span data-i="s1">Eventos</span><span data-i="s2">Esportes</span><span data-i="s3">Lojinha</span><span data-i="s4">Bateria</span><span>Cheers</span></div>
+            <div class="row"><span data-i="r1">Aluguel de som</span><span class="ok" data-i="cp">✓ comprovante</span><em>− R$ 850,00</em></div>
+            <div class="row"><span data-i="r2">Venda de ingressos</span><span class="ok" data-i="cp">✓ comprovante</span><em class="in">+ R$ 3.200,00</em></div>
+            <div class="row"><span data-i="r3">Decoração</span><span class="ok" data-i="cp">✓ comprovante</span><em>− R$ 410,50</em></div>
+          </div>
+          <span class="ill" data-i="ill">ilustração da interface</span>
+        </div>
+        <div class="info">
+          <span class="kick" data-i="p3k">Gestão financeira · Atlética universitária</span>
+          <h3>Atlética Marreta</h3>
+          <p class="lead" data-i="p3l">As finanças de uma diretoria inteira, cada setor no seu quadrado.</p>
+          <p class="desc" data-i="p3d">Cada diretor vê só o próprio setor, a tesouraria confere os lançamentos e só a presidência enxerga tudo. Todo gasto entra com comprovante, e cada sessão sai em Excel, pronta pra prestação de contas.</p>
+          <ul class="feat"><li data-i="p3a">Acesso por código, sem senha pra membros</li><li data-i="p3b">Cargos e permissões por setor</li><li data-i="p3c">Comprovante obrigatório em todo lançamento</li><li data-i="p3e">Gráficos e Excel por sessão</li></ul>
+          <div class="tags"><span>Supabase</span><span>Vercel</span></div>
+          <span class="lock" data-i="priv">🔒 Sistema privado do cliente</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.how{background:var(--paper);color:#14141a}
+.how .head p{color:#55555f}
+.how .k{color:#b8321b}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+.step{position:relative;background:#fff;border-radius:22px;padding:28px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 20px 40px -24px rgba(0,0,0,.2)}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;margin-bottom:18px;font:700 18px var(--mono);color:#fff;background:var(--c)}
+.step h3{font-size:24px;font-weight:800;margin-bottom:10px}
+.step p{margin:0;color:#4a4a55}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec how" id="processo">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="k">~/processo</span><h2 data-i="hTitle">Como eu trabalho</h2></div>
+      <p data-i="hSub">Primeiro eu entendo, depois eu desenho, e só então eu codifico.</p>
+    </div>
+    <div class="steps">
+      <div class="step" style="--c:var(--coral)"><h3 data-i="h1">Entendo o negócio</h3><p data-i="h1p">Antes de abrir o editor, quero saber como a sua empresa funciona hoje e onde ela perde tempo.</p></div>
+      <div class="step" style="--c:var(--pink)"><h3 data-i="h2">Desenho a experiência</h3><p data-i="h2p">Penso cada tela como designer: o que aparece primeiro, o que dá pra tirar e como fica bonito no celular.</p></div>
+      <div class="step" style="--c:#0a0b0f"><h3 data-i="h3">Entrego funcionando</h3><p data-i="h3p">Código limpo, publicado e pronto pra usar. E continuo por perto pra ajustar o que precisar.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(32px,6vw,90px);align-items:start}
+.about h2{font-size:clamp(36px,5vw,68px);font-weight:900;font-stretch:120%;letter-spacing:-.02em}
+.about h2 span{background:linear-gradient(100deg,var(--coral),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.about h2 code{font-family:var(--mono);font-weight:600;color:var(--mint);letter-spacing:-.04em}
+.txt p{font-size:19px;color:#d3d4da;margin:0 0 18px}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:clamp(40px,5vw,64px)}
+.sk{background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:22px}
+.sk h3{font:600 13px var(--mono);color:var(--mint);margin-bottom:14px}
+.sk ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.sk li{padding:7px 12px;border-radius:10px;background:#1a1d25;font-size:15px}
+@media(max-width:860px){.about,.skills{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="sobre">
+  <div class="wrap">
+    <span class="k">~/sobre</span>
+    <div class="about">
+      <h2><span data-i="aT1">Metade designer,</span><br><code data-i="aT2">metade dev.</code></h2>
+      <div class="txt">
+        <p data-i="a1">Sou o Júlio, tenho 21 anos e moro em Porto Velho. Faço um pouco de tudo: design, edição de vídeo e programação.</p>
+        <p data-i="a2">Aprendi TI por conta própria e foi assim que comecei a fazer sites, apps e painéis para empresas. O design me ensinou a pensar em quem vai usar. O código me deu o jeito de fazer isso funcionar.</p>
+        <p data-i="a3">No fim, é isso que eu entrego: sistema que resolve o problema e que dá gosto de abrir.</p>
+      </div>
+    </div>
+    <div class="skills">
+      <div class="sk"><h3 data-i="k1">// código</h3><ul><li>React</li><li>TypeScript</li><li>Python</li></ul></div>
+      <div class="sk"><h3 data-i="k2">// produto e infra</h3><ul><li>Supabase</li><li>Vercel</li><li>Stripe</li><li>Gemini API</li><li data-i="kW">Integração com WhatsApp</li></ul></div>
+      <div class="sk"><h3 data-i="k3">// criação</h3><ul><li data-i="kD">Design de interfaces</li><li data-i="kA">Arte e design gráfico</li><li data-i="kV">Edição de vídeo</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cta{position:relative;overflow:hidden;border-radius:32px;padding:clamp(40px,7vw,96px) clamp(24px,5vw,72px);background:linear-gradient(120deg,#1a0c14,#0a0b0f 50%,#06181a);border:1px solid var(--line)}
+.cta::before{content:"";position:absolute;width:520px;height:520px;left:-160px;top:-200px;border-radius:50%;background:radial-gradient(var(--pink),transparent 65%);opacity:.35}
+.cta::after{content:"";position:absolute;width:520px;height:520px;right:-180px;bottom:-240px;border-radius:50%;background:radial-gradient(var(--mint),transparent 65%);opacity:.25}
+.cta>*{position:relative;z-index:1}
+.cta h2{font-size:clamp(38px,6.4vw,92px);font-weight:900;font-stretch:122%;letter-spacing:-.025em;max-width:14ch}
+.cta p{color:#c9cad2;font-size:19px;max-width:520px;margin:18px 0 30px}
+.cbtns{display:flex;flex-wrap:wrap;gap:12px}
+.b3{background:transparent;border:1px solid #3a3d48;color:#fff}
+.b3:hover{border-color:var(--mint)}
+footer{padding:36px 0 120px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(min-width:761px){footer{padding-bottom:40px}}
+</style>
+<section class="sec" id="contato">
+  <div class="wrap">
+    <div class="cta">
+      <span class="k">~/contato</span>
+      <h2 data-i="cT">Bora tirar seu projeto do papel?</h2>
+      <p data-i="cP">Me chama no LinkedIn ou no Fiverr que a gente conversa sobre o que você precisa.</p>
+      <div class="cbtns">
+        <a class="btn b2" href="https://www.linkedin.com/in/j%C3%BAlio-c%C3%A9sar-souza-daronco-244561453" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn b1" href="https://www.fiverr.com/devvjulio" target="_blank" rel="noopener">Fiverr @devvjulio ↗</a>
+        <button class="btn b3" id="copy" data-i="copy">Copiar link do LinkedIn</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 Júlio César Souza Daronco</span><span data-i="foot">Feito do pixel ao código.</span></div></footer>
+
+<style>
+.tab{display:none}
+@media(max-width:760px){
+  .tab{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;padding:6px;border-radius:22px;transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .35s}
+  /* Na abertura a barra fica escondida para não cobrir o nome; aparece ao rolar. */
+  .tab.away{transform:translateY(calc(100% + 24px));opacity:0;pointer-events:none}
+  .tab a{display:grid;justify-items:center;gap:3px;padding:8px 0;min-height:52px;border-radius:16px;text-decoration:none;font-size:12px;color:#c9cad2}
+  .tab a.on{background:rgba(46,242,192,.14);color:var(--mint)}
+  .tab svg{width:20px;height:20px}
+}
+</style>
+<nav class="tab glass away" data-ia="aTab" aria-label="Navegação">
+  <a href="#hero" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span data-i="nHome">Início</span></a>
+  <a href="#projetos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8"/></svg><span data-i="nProj">Projetos</span></a>
+  <a href="#sobre"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg><span data-i="nSobre">Sobre</span></a>
+  <a href="#contato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H8l-4 4z"/></svg><span data-i="nCont">Contato</span></a>
+</nav>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+
+const T={
+pt:{title:'Júlio Daronco | Desenvolvedor web e designer',desc:'Desenvolvedor web e designer em Porto Velho, RO. Sistemas que funcionam e interfaces que dá vontade de usar.',aLogo:'Júlio Daronco, início',aNav:'Principal',aLang:'Ver em inglês',aHero:'Apresentação',aKnob:'Divisão entre design e código',aTab:'Navegação',nProj:'Projetos',nSobre:'Sobre',nCont:'Contato',nHome:'Início',dSub:'Interfaces com cara de marca, que dá vontade de usar.',cSub:'Sistemas que funcionam de verdade, do banco de dados ao deploy.',snipStatus:'aceitando projetos',hint:'passe o mouse',hintT:'arraste',role:'Desenvolvedor web e designer',status:'Aceitando projetos',cta1:'Ver projetos',cta2:'Falar comigo',
+pTitle:'Coisa real, rodando.',pSub:'Sistemas feitos para negócios de verdade, do primeiro rascunho ao deploy.',
+p1k:'Sistema comercial · Em produção',p1l:'O dia a dia de uma loja de cortinas e persianas sob medida, num sistema só.',p1d:'A Cazanotto, de João Pessoa, montava orçamento na mão e acompanhava pedido em planilha. Agora o vendedor calcula o orçamento pelas medidas na frente do cliente, e o pedido segue no sistema até a instalação.',p1a:'Orçamento calculado por medida e produto',p1b:'Cadastro e histórico de clientes',p1c:'Funil, agenda e indicadores',p1e:'Pedidos do aprovado até a instalação',priv:'🔒 Sistema privado do cliente',
+m1:'gastei 42 no mercado',m2:'Anotado ✅ R$ 42,00 em Mercado. Você já usou 61% do orçamento de alimentação deste mês.',m3:'posso comprar um tênis de 600?',m4:'Dá, mas parcelado em 3x fica mais leve com as contas que vencem dia 10. Quer que eu explique?',dMes:'Gastos do mês',c1:'Mercado',c2:'Transporte',c3:'Lazer',c4:'Contas',ill:'ilustração da interface',
+p2k:'Produto próprio · SaaS',p2l:'Controle de gastos pelo WhatsApp, com um painel pra ver pra onde o dinheiro vai.',p2d:'Você manda uma mensagem com o gasto e ele anota. No painel aparecem os gráficos. E antes de uma compra dá pra perguntar se vale a pena: a IA olha sua renda e seus gastos e diz se compensa comprar, parcelar e em quantas vezes.',p2a:'Registro de gastos por mensagem',p2b:'Painel web com gráficos',p2c:'IA que aconselha compras',p2e:'Assinaturas com Stripe',
+fT:'Eventos · Sessão Calourada',fX:'Exportar Excel',s1:'Eventos',s2:'Esportes',s3:'Lojinha',s4:'Bateria',r1:'Aluguel de som',r2:'Venda de ingressos',r3:'Decoração',cp:'✓ comprovante',
+p3k:'Gestão financeira · Atlética universitária',p3l:'As finanças de uma diretoria inteira, cada setor no seu quadrado.',p3d:'Cada diretor vê só o próprio setor, a tesouraria confere os lançamentos e só a presidência enxerga tudo. Todo gasto entra com comprovante, e cada sessão sai em Excel, pronta pra prestação de contas.',p3a:'Acesso por código, sem senha pra membros',p3b:'Cargos e permissões por setor',p3c:'Comprovante obrigatório em todo lançamento',p3e:'Gráficos e Excel por sessão',
+hTitle:'Como eu trabalho',hSub:'Primeiro eu entendo, depois eu desenho, e só então eu codifico.',h1:'Entendo o negócio',h1p:'Antes de abrir o editor, quero saber como a sua empresa funciona hoje e onde ela perde tempo.',h2:'Desenho a experiência',h2p:'Penso cada tela como designer: o que aparece primeiro, o que dá pra tirar e como fica bonito no celular.',h3:'Entrego funcionando',h3p:'Código limpo, publicado e pronto pra usar. E continuo por perto pra ajustar o que precisar.',
+aT1:'Metade designer,',aT2:'metade dev.',a1:'Sou o Júlio, tenho 21 anos e moro em Porto Velho. Faço um pouco de tudo: design, edição de vídeo e programação.',a2:'Aprendi TI por conta própria e foi assim que comecei a fazer sites, apps e painéis para empresas. O design me ensinou a pensar em quem vai usar. O código me deu o jeito de fazer isso funcionar.',a3:'No fim, é isso que eu entrego: sistema que resolve o problema e que dá gosto de abrir.',
+k1:'// código',k2:'// produto e infra',k3:'// criação',kW:'Integração com WhatsApp',kD:'Design de interfaces',kA:'Arte e design gráfico',kV:'Edição de vídeo',
+cT:'Bora tirar seu projeto do papel?',cP:'Me chama no LinkedIn ou no Fiverr que a gente conversa sobre o que você precisa.',copy:'Copiar link do LinkedIn',copied:'Link copiado!',foot:'Feito do pixel ao código.',w2:'<código/>'},
+en:{title:'Júlio Daronco | Web developer and designer',desc:'Web developer and designer in Porto Velho, Brazil. Systems that work and interfaces people enjoy using.',aLogo:'Júlio Daronco, home',aNav:'Main',aLang:'Ver em português',aHero:'Introduction',aKnob:'Divider between design and code',aTab:'Navigation',nProj:'Work',nSobre:'About',nCont:'Contact',nHome:'Home',dSub:'Interfaces with real personality, the kind people enjoy using.',cSub:'Systems that actually work, from the database to the deploy.',snipStatus:'open for projects',hint:'move your mouse',hintT:'drag',role:'Web developer and designer',status:'Open for projects',cta1:'See my work',cta2:'Get in touch',
+pTitle:'Real things, running.',pSub:'Systems built for real businesses, from the first sketch to the deploy.',
+p1k:'Sales system · In production',p1l:'Everything a custom curtain and blinds store does day to day, in one system.',p1d:'Cazanotto, from João Pessoa, used to price quotes by hand and track orders in spreadsheets. Now the salesperson builds the quote from the measurements right in front of the customer, and the order moves through the system until installation.',p1a:'Quotes priced by measurements and product',p1b:'Customer records and history',p1c:'Sales funnel, calendar and metrics',p1e:'Orders from approval to installation',priv:'🔒 Private client system',
+m1:'spent 42 at the grocery store',m2:'Logged ✅ R$ 42.00 in Groceries. You have used 61% of this month\'s food budget.',m3:'can I buy sneakers for 600?',m4:'You can, but splitting it into 3 payments is easier on the bills due on the 10th. Want me to explain?',dMes:'Spent this month',c1:'Groceries',c2:'Transport',c3:'Leisure',c4:'Bills',ill:'interface illustration',
+p2k:'My own product · SaaS',p2l:'Expense tracking through WhatsApp, with a dashboard that shows where the money goes.',p2d:'You send a message with the expense and it logs it. The dashboard shows the charts. And before buying something you can ask if it\'s worth it: the AI looks at your income and spending and tells you whether to buy, split it into installments, and how many.',p2a:'Expenses logged by message',p2b:'Web dashboard with charts',p2c:'AI that advises on purchases',p2e:'Subscriptions with Stripe',
+fT:'Events · Freshman party',fX:'Export to Excel',s1:'Events',s2:'Sports',s3:'Store',s4:'Drumline',r1:'Sound rental',r2:'Ticket sales',r3:'Decoration',cp:'✓ receipt',
+p3k:'Financial management · University athletics club',p3l:'The finances of a whole board, each department in its own lane.',p3d:'Each director sees only their own department, the treasury reviews every entry and only the presidency sees everything. Every expense needs a receipt, and each session exports to Excel, ready for accountability.',p3a:'Code access, no password for members',p3b:'Roles and permissions by department',p3c:'Receipt required on every entry',p3e:'Charts and Excel per session',
+hTitle:'How I work',hSub:'First I understand, then I design, and only then I code.',h1:'I learn the business',h1p:'Before opening the editor, I want to know how your company works today and where it loses time.',h2:'I design the experience',h2p:'I approach every screen as a designer: what shows first, what can go, and how it looks on a phone.',h3:'I ship it working',h3p:'Clean code, deployed and ready to use. And I stay around to adjust whatever you need.',
+aT1:'Half designer,',aT2:'half dev.',a1:'I\'m Júlio, I\'m 21 and I live in Porto Velho, Brazil. I do a bit of everything: design, video editing and programming.',a2:'I taught myself tech, and that\'s how I started building websites, apps and dashboards for companies. Design taught me to think about who will use it. Code gave me the way to make it work.',a3:'In the end, that\'s what I deliver: systems that solve the problem and feel good to open.',
+k1:'// code',k2:'// product and infra',k3:'// creative',kW:'WhatsApp integration',kD:'Interface design',kA:'Art and graphic design',kV:'Video editing',
+cT:'Ready to get your project off the ground?',cP:'Reach me on LinkedIn or Fiverr and let\'s talk about what you need.',copy:'Copy LinkedIn link',copied:'Link copied!',foot:'Made from pixel to code.',w2:'<code/>'}
+};
+let lang='pt';
+try{lang=localStorage.getItem('jd-lang')||(/^pt/i.test(navigator.language)?'pt':'en')}catch(e){}
+const touch=matchMedia('(hover: none)').matches;
+function setLang(l){
+  lang=l;document.documentElement.lang=l==='pt'?'pt-BR':'en';
+  $$('[data-i]').forEach(e=>{const v=T[l][e.dataset.i];if(v!=null)e.textContent=v});
+  $$('[data-ia]').forEach(e=>{const v=T[l][e.dataset.ia];if(v!=null)e.setAttribute('aria-label',v)});
+  document.title=T[l].title;
+  $('meta[name="description"]').setAttribute('content',T[l].desc);
+  $$('.wr').forEach(e=>e.textContent=T[l].w2);
+  $('#hint').textContent=touch?T[l].hintT:T[l].hint;
+  $('#lang').textContent=l==='pt'?'EN':'PT';
+  try{localStorage.setItem('jd-lang',l)}catch(e){}
+}
+$('#lang').addEventListener('click',()=>setLang(lang==='pt'?'en':'pt'));
+setLang(lang);
+
+$('#copy').addEventListener('click',async e=>{
+  const b=e.currentTarget;
+  try{await navigator.clipboard.writeText('https://www.linkedin.com/in/j%C3%BAlio-c%C3%A9sar-souza-daronco-244561453');b.textContent=T[lang].copied;setTimeout(()=>b.textContent=T[lang].copy,2000)}catch(err){b.textContent='linkedin.com/in/júlio-césar-souza-daronco'}
+});
+
+const stage=$('#stage'),codeL=$('#codeL'),bar=$('#bar'),knob=$('#knob'),hint=$('#hint');
+// pinned: a pessoa posicionou a divisão pelo teclado; a animação automática não pode tomar o controle de volta.
+let x=1,tx=.5,last=-1e9,drag=false,moved=false,pinned=false,t0=performance.now();
+const toX=cx=>{const r=stage.getBoundingClientRect();return clamp((cx-r.left)/r.width,.04,.96)};
+stage.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'||drag){pinned=false;tx=toX(e.clientX);last=performance.now();if(!moved){moved=true;hint.style.opacity=0}}});
+stage.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'){tx=toX(e.clientX);last=performance.now()}});
+knob.addEventListener('pointerdown',e=>{drag=true;knob.setPointerCapture(e.pointerId);hint.style.opacity=0;moved=true});
+knob.addEventListener('pointermove',e=>{if(drag){tx=toX(e.clientX);last=performance.now()}});
+const stop=()=>{drag=false};knob.addEventListener('pointerup',stop);knob.addEventListener('pointercancel',stop);
+const KEY_STEP={ArrowLeft:-.05,ArrowDown:-.05,ArrowRight:.05,ArrowUp:.05};
+knob.addEventListener('keydown',e=>{
+  if(e.key in KEY_STEP)tx=clamp(tx+KEY_STEP[e.key],.04,.96);
+  else if(e.key==='Home')tx=.04;
+  else if(e.key==='End')tx=.96;
+  else return;
+  e.preventDefault();pinned=true;moved=true;hint.style.opacity=0;last=performance.now();
+});
+let shownX=-1,ariaX=-1;
+function setX(v){
+  if(Math.abs(v-shownX)<.0004)return; // nada mudou: evita reescrever estilo a cada quadro
+  shownX=v;codeL.style.clipPath=`inset(0 0 0 ${v*100}%)`;bar.style.left=v*100+'%';
+  const pct=Math.round(v*100);if(pct!==ariaX){ariaX=pct;knob.setAttribute('aria-valuenow',pct)}
+}
+
+const cv=$('#ascii'),ctx=cv.getContext('2d'),img=$('#photo'),fig=cv.parentElement;
+const RAMP=' .,:;-=+*cxoea0O#%@',GL='01<>/{}[]=+*#$;&';
+let cols=0,rows=0,cw=0,chh=0,dpr=1,A=null,Lv=null,base=null,cur=null,ttl=null,ready=false,cols8=[];
+for(let i=0;i<8;i++){const a=.42+.58*(i/7);cols8.push(`rgba(46,242,192,${a.toFixed(2)})`)}
+function build(){
+  const W=fig.clientWidth,H=fig.clientHeight;if(!W||!H||!img.naturalWidth)return;
+  dpr=Math.min(devicePixelRatio||1,2);cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
+  const fs=W<300?7:W<420?8:W<560?9:10;cw=fs*.6;chh=fs*1.05;
+  cols=Math.floor(W/cw);rows=Math.floor(H/chh);
+  const o=document.createElement('canvas');o.width=cols;o.height=rows;
+  const oc=o.getContext('2d',{willReadFrequently:true});oc.drawImage(img,0,0,cols,rows);
+  let d;try{d=oc.getImageData(0,0,cols,rows).data}catch(e){ready=false;fig.classList.add('nf');return}
+  const n=cols*rows;A=new Uint8Array(n);Lv=new Float32Array(n);base=new Array(n);cur=new Array(n);ttl=new Uint8Array(n);
+  let mn=1,mx=0;
+  for(let i=0;i<n;i++){const a=d[i*4+3];A[i]=a>70?1:0;const l=(.2126*d[i*4]+.7152*d[i*4+1]+.0722*d[i*4+2])/255;Lv[i]=l;if(A[i]){if(l<mn)mn=l;if(l>mx)mx=l}}
+  const span=Math.max(.05,mx-mn);
+  for(let i=0;i<n;i++){if(!A[i]){base[i]=' ';continue}let l=Math.pow((Lv[i]-mn)/span,.75);Lv[i]=l;base[i]=RAMP[Math.max(2,Math.round((.18+.82*l)*(RAMP.length-1)))];cur[i]=base[i]}
+  ctx.font=`500 ${fs*dpr}px "JetBrains Mono",monospace`;ctx.textBaseline='top';
+  ready=true;
+}
+let inView=true;new IntersectionObserver(es=>{inView=es[0].isIntersecting}).observe(stage);
+let lastDraw=0;
+function draw(now){
+  if(!ready)return;
+  const intro=reduce?1:clamp((now-t0-200)/1500,0,1);
+  ctx.clearRect(0,0,cv.width,cv.height);
+  const sr=stage.getBoundingClientRect(),fr=fig.getBoundingClientRect();
+  const c0=Math.max(0,Math.floor((sr.left+x*sr.width-fr.left)/cw)-1);
+  if(c0>=cols)return;
+  const band=reduce?-99:((now/22)%(rows+40))-20;
+  if(!reduce){const k=Math.ceil(cols*rows*.003);for(let j=0;j<k;j++){const i=(Math.random()*cols*rows)|0;if(A[i]){cur[i]=GL[(Math.random()*GL.length)|0];ttl[i]=3+((Math.random()*8)|0)}}}
+  const pw=cw*dpr,ph=chh*dpr;
+  for(let r=0;r<rows;r++){
+    const db=Math.abs(r-band),boost=db<3?.55*(1-db/3):0;
+    for(let c=c0;c<cols;c++){
+      const i=r*cols+c;if(!A[i])continue;
+      let ch=cur[i];
+      if(ttl[i]){if(--ttl[i]===0)cur[i]=base[i]}
+      if(intro<1&&Math.random()>intro)ch=GL[(Math.random()*GL.length)|0];
+      let l=Math.min(1,Lv[i]+boost);
+      if(boost>.3&&Math.random()<.35)ch=Math.random()<.5?'0':'1';
+      ctx.fillStyle=l>.84?'#e9fff8':cols8[Math.min(7,((.25+.75*l)*8)|0)];
+      ctx.fillText(ch,c*pw,r*ph);
+    }
+  }
+}
+function loop(now){
+  const idle=now-last>2600;
+  if(idle&&!reduce&&!pinned){const p=(now-t0)/1000;tx=moved||touch?.5+.2*Math.sin(p*.7):(p<2.2?.5:.5+.16*Math.sin((p-2.2)*.8))}
+  x+=(tx-x)*(reduce?1:.09);setX(x);
+  if(inView&&now-lastDraw>(touch?50:38)){draw(now);lastDraw=now}
+  requestAnimationFrame(loop);
+}
+const go=()=>{build();requestAnimationFrame(loop)};
+img.complete&&img.naturalWidth?go():img.addEventListener('load',go,{once:true});
+document.fonts&&document.fonts.ready.then(build);
+const ro=new ResizeObserver(()=>build());ro.observe(fig);
+
+const secs=['hero','projetos','sobre','contato'].map(id=>document.getElementById(id));
+const tabs=$$('.tab a');
+const so=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){tabs.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}})},{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>so.observe(s));
+
+// Celular: a barra de baixo só aparece depois que a abertura sai da tela, para não cobrir o nome.
+const tabBar=$('.tab');
+new IntersectionObserver(([e])=>tabBar.classList.toggle('away',e.intersectionRatio>.45),{threshold:[0,.45,1]}).observe(stage);
+
+$$('.shot').forEach(s=>s.addEventListener('pointermove',e=>{const r=s.getBoundingClientRect();s.style.setProperty('--mx',(e.clientX-r.left)/r.width*100+'%');s.style.setProperty('--my',(e.clientY-r.top)/r.height*100+'%')}));
+}
+</script>
+</body>
+</html>

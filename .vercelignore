@@ -1,0 +1,6 @@
+.env*
+.vercel
+CLAUDE.md
+README.md
+prints/
+.vercelignore
