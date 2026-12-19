@@ -30,6 +30,7 @@ Todo texto visível tem `data-i="chave"`. Os textos ficam no objeto `T` (`T.pt` 
 - Mobile first: confira em 375px e em 1440px antes de dar uma mudança por terminada.
 - Sem frameworks e sem build, a menos que o Júlio peça.
 - Não invente números, resultados ou depoimentos. As telas do Meu Tesoureiro e da Atlética Marreta são ilustrações, marcadas como "ilustração da interface".
+- Decidido em 19/12/2026: as ilustrações ficam. Não há print real possível sem expor dados: o painel do Meu Tesoureiro exige login pelo WhatsApp e mostra dados de usuários, a página de vendas dele usa só uma montagem de chat, e o sistema da Atlética Marreta é privado do cliente. Só troque por print se o Júlio mandar imagens já limpas na pasta `prints/` (fora do ar pelo `.vercelignore`).
 - Nada de dados reais de clientes em prints.
 
 ## Rodar e publicar
