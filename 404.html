@@ -64,7 +64,7 @@ h1{margin-top:8px;font-size:clamp(28px,4.4vw,40px);font-weight:800;font-stretch:
 <body>
 <header class="top">
   <a class="pill" href="/" data-ia="aLogo" aria-label="Júlio Daronco, início"><img src="/favicon.svg" alt="" width="36" height="36">Júlio Daronco</a>
-  <button class="lang" id="lang" type="button" data-ia="aLang" aria-label="Ver em inglês">EN</button>
+  <button class="lang" id="lang" type="button" data-ia="aLang" aria-label="EN, ver em inglês">EN</button>
 </header>
 
 <div class="stage" id="stage" aria-hidden="true">
@@ -97,8 +97,8 @@ h1{margin-top:8px;font-size:clamp(28px,4.4vw,40px);font-weight:800;font-stretch:
 
 <script>
 const T={
-  pt:{title:'Página não encontrada | Júlio Daronco',k:'~/erro 404',h:'Essa página não existe.',p:'O link pode estar errado ou a página mudou de lugar. O resto do site continua aqui.',err:'erro: caminho não encontrado',b1:'Voltar ao início',b2:'Ver projetos',aLogo:'Júlio Daronco, início',aLang:'Ver em inglês',aNav:'Para onde ir',btn:'EN',html:'pt-BR'},
-  en:{title:'Page not found | Júlio Daronco',k:'~/error 404',h:"This page doesn't exist.",p:'The link may be wrong or the page has moved. The rest of the site is still here.',err:'error: no such path',b1:'Back to home',b2:'See projects',aLogo:'Júlio Daronco, home',aLang:'Ver em português',aNav:'Where to go',btn:'PT',html:'en'}
+  pt:{title:'Página não encontrada | Júlio Daronco',k:'~/erro 404',h:'Essa página não existe.',p:'O link pode estar errado ou a página mudou de lugar. O resto do site continua aqui.',err:'erro: caminho não encontrado',b1:'Voltar ao início',b2:'Ver projetos',aLogo:'Júlio Daronco, início',aLang:'EN, ver em inglês',aNav:'Para onde ir',btn:'EN',html:'pt-BR'},
+  en:{title:'Page not found | Júlio Daronco',k:'~/error 404',h:"This page doesn't exist.",p:'The link may be wrong or the page has moved. The rest of the site is still here.',err:'error: no such path',b1:'Back to home',b2:'See projects',aLogo:'Júlio Daronco, home',aLang:'PT, ver em português',aNav:'Where to go',btn:'PT',html:'en'}
 };
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const root=document.documentElement;
