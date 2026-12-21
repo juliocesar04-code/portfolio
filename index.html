@@ -271,76 +271,45 @@ a:hover>.arr{transform:translate(3px,-3px)}
       </article>
 
 <style>
-.duo{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:14px;align-items:end}
-.phone{background:#0b141a;border-radius:24px;padding:14px 12px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);border:6px solid #1b1f24}
-.chat{display:grid;gap:8px;font-size:13px;line-height:1.4}
-.msg{max-width:88%;padding:8px 10px;border-radius:10px;color:#e9edef}
-.me{justify-self:end;background:#005c4b;border-top-right-radius:2px}
-.bot{background:#202c33;border-top-left-radius:2px}
-.msg small{display:block;text-align:right;font-size:10px;color:#9aa9b0;margin-top:2px}
-.dash{background:#fff;border-radius:16px;padding:16px;color:#16181d;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
-.dash b{font-size:13px;color:#6b7280;font-weight:600}
-.dash strong{display:block;font-size:24px;font-weight:800;margin:2px 0 12px}
-.cats{display:grid;gap:8px}
-.cat{display:grid;grid-template-columns:76px minmax(0,1fr);align-items:center;gap:8px;font-size:12px;color:#4b5563}
-.cat div{height:10px;border-radius:5px;background:#eef0f3;overflow:hidden}
-.cat div i{display:block;height:100%;border-radius:5px;background:#16a34a}
-@media(max-width:480px){.duo{grid-template-columns:minmax(0,1fr)}.dash{display:none}}
+/* Tela do computador com o celular por cima, usado nos dois projetos que têm versão de celular */
+.telas{position:relative;padding-bottom:9%}
+.telas img{display:block;width:100%;height:auto}
+.telas .browser{width:88%}
+.telas .cel{position:absolute;right:0;bottom:0;width:35%;border:5px solid #15181d;border-radius:24px;overflow:hidden;background:#15181d;box-shadow:0 30px 60px -18px rgba(0,0,0,.7)}
+.telas .cel img{border-radius:18px}
+.escuro .bbar{background:#1b2140}.escuro .bbar i{background:#3a4470}.escuro .bbar span{background:#0f1733;color:#aab4d6}
+@media(max-width:560px){
+  .telas{padding-bottom:0}
+  .telas .browser{width:100%}
+  .telas .cel{position:relative;width:62%;margin:-14% 0 0 auto}
+}
 </style>
       <article class="proj">
         <div class="shot" style="--tone:linear-gradient(140deg,#0f5132,#22c55e)">
-          <div class="duo">
-            <div class="phone"><div class="chat">
-              <div class="msg me" data-i="m1">gastei 42 no mercado</div>
-              <div class="msg bot" data-i="m2">Anotado ✅ R$ 42,00 em Mercado. Você já usou 61% do orçamento de alimentação deste mês.</div>
-              <div class="msg me" data-i="m3">posso comprar um tênis de 600?</div>
-              <div class="msg bot" data-i="m4">Dá, mas parcelado em 3x fica mais leve com as contas que vencem dia 10. Quer que eu explique?</div>
-            </div></div>
-            <div class="dash"><b data-i="dMes">Gastos do mês</b><strong>R$ 2.348,90</strong>
-              <div class="cats">
-                <div class="cat"><span data-i="c1">Mercado</span><div><i style="width:78%"></i></div></div>
-                <div class="cat"><span data-i="c2">Transporte</span><div><i style="width:52%"></i></div></div>
-                <div class="cat"><span data-i="c3">Lazer</span><div><i style="width:34%"></i></div></div>
-                <div class="cat"><span data-i="c4">Contas</span><div><i style="width:66%"></i></div></div>
-              </div>
-            </div>
+          <div class="telas">
+            <div class="browser"><div class="bbar"><i></i><i></i><i></i><span>meutesoureiroapp.com.br</span></div><img src="tesoureiro-painel.webp" alt="Painel do Meu Tesoureiro com o resumo do mês e os gastos por categoria, com dados de exemplo" loading="lazy" width="1400" height="1094"></div>
+            <div class="cel"><img src="tesoureiro-chat.webp" alt="Conversa no WhatsApp em que o Tesoureiro anota um gasto e aconselha uma compra" loading="lazy" width="580" height="780"></div>
           </div>
-          <span class="ill" data-i="ill">ilustração da interface</span>
+          <span class="ill" data-i="ill">telas do app, dados de exemplo</span>
         </div>
         <div class="info">
           <span class="kick" data-i="p2k">Produto próprio · SaaS</span>
           <h3>Meu Tesoureiro</h3>
           <p class="lead" data-i="p2l">Controle de gastos pelo WhatsApp, com um painel pra ver pra onde o dinheiro vai.</p>
           <p class="desc" data-i="p2d">Você manda uma mensagem com o gasto e ele anota. No painel aparecem os gráficos. E antes de uma compra dá pra perguntar se vale a pena: a IA olha sua renda e seus gastos e diz se compensa comprar, parcelar e em quantas vezes.</p>
-          <ul class="feat"><li data-i="p2a">Registro de gastos por mensagem</li><li data-i="p2b">Painel web com gráficos</li><li data-i="p2c">IA que aconselha compras</li><li data-i="p2e">Assinaturas com Stripe</li></ul>
-          <div class="tags"><span>WhatsApp</span><span>Gemini API</span><span>Stripe</span><span>Vercel</span></div>
+          <ul class="feat"><li data-i="p2a">Registro de gastos por mensagem</li><li data-i="p2b">Painel web com gráficos</li><li data-i="p2c">IA que aconselha compras</li><li data-i="p2e">Assinaturas com Mercado Pago</li></ul>
+          <div class="tags"><span>WhatsApp</span><span>Gemini API</span><span>Mercado Pago</span><span>Vercel</span></div>
           <a class="go" href="https://meutesoureiroapp.com.br" target="_blank" rel="noopener">meutesoureiroapp.com.br <span class="arr" aria-hidden="true">↗</span></a>
         </div>
       </article>
 
-<style>
-.fin{background:#121218;border-radius:16px;padding:16px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);color:#e8e8ee}
-.fin header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
-.fin header b{font-size:15px}
-.xl{font:600 11px var(--mono);background:#1f7a46;color:#fff;padding:6px 10px;border-radius:8px;white-space:nowrap}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
-.chips span{font-size:11px;padding:5px 10px;border-radius:999px;background:#1d1d26;color:#b9b9c6}
-.chips span:first-child{background:#ffc531;color:#1a1400;font-weight:700}
-.row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:9px 0;border-top:1px solid #23232d;font-size:12.5px}
-.row em{font-style:normal;color:#ff8a8a;font-family:var(--mono)}
-.row em.in{color:#6ee7a8}
-.ok{font:10px var(--mono);color:#6ee7a8;background:#10291c;padding:3px 7px;border-radius:6px;white-space:nowrap}
-</style>
       <article class="proj">
         <div class="shot" style="--tone:linear-gradient(140deg,#3b2a00,#e0a400)">
-          <div class="fin">
-            <header><b data-i="fT">Eventos · Sessão Calourada</b><span class="xl" data-i="fX">Exportar Excel</span></header>
-            <div class="chips"><span data-i="s1">Eventos</span><span data-i="s2">Esportes</span><span data-i="s3">Lojinha</span><span data-i="s4">Bateria</span><span>Cheers</span></div>
-            <div class="row"><span data-i="r1">Aluguel de som</span><span class="ok" data-i="cp">✓ comprovante</span><em>− R$ 850,00</em></div>
-            <div class="row"><span data-i="r2">Venda de ingressos</span><span class="ok" data-i="cp">✓ comprovante</span><em class="in">+ R$ 3.200,00</em></div>
-            <div class="row"><span data-i="r3">Decoração</span><span class="ok" data-i="cp">✓ comprovante</span><em>− R$ 410,50</em></div>
+          <div class="telas escuro">
+            <div class="browser"><div class="bbar"><i></i><i></i><i></i><span>caixa da tribo</span></div><img src="marreta-painel.webp" alt="Painel da Atlética Marreta com saldo em caixa e gráfico de entradas e gastos por setor, com dados de exemplo" loading="lazy" width="1400" height="1039"></div>
+            <div class="cel"><img src="marreta-evento.webp" alt="Tela de um evento no celular, com orçamento, gastos e categorias" loading="lazy" width="600" height="985"></div>
           </div>
-          <span class="ill" data-i="ill">ilustração da interface</span>
+          <span class="ill" data-i="ill">telas do app, dados de exemplo</span>
         </div>
         <div class="info">
           <span class="kick" data-i="p3k">Gestão financeira · Atlética universitária</span>
@@ -410,7 +379,7 @@ a:hover>.arr{transform:translate(3px,-3px)}
     </div>
     <div class="skills">
       <div class="sk"><h3 data-i="k1">// código</h3><ul><li>React</li><li>TypeScript</li><li>Python</li></ul></div>
-      <div class="sk"><h3 data-i="k2">// produto e infra</h3><ul><li>Supabase</li><li>Vercel</li><li>Stripe</li><li>Gemini API</li><li data-i="kW">Integração com WhatsApp</li></ul></div>
+      <div class="sk"><h3 data-i="k2">// produto e infra</h3><ul><li>Supabase</li><li>Vercel</li><li>Mercado Pago</li><li>Gemini API</li><li data-i="kW">Integração com WhatsApp</li></ul></div>
       <div class="sk"><h3 data-i="k3">// criação</h3><ul><li data-i="kD">Design de interfaces</li><li data-i="kA">Arte e design gráfico</li><li data-i="kV">Edição de vídeo</li></ul></div>
     </div>
   </div>
@@ -475,9 +444,9 @@ const T={
 pt:{title:'Júlio Daronco | Desenvolvedor web e designer',desc:'Desenvolvedor web e designer em Porto Velho, RO. Sistemas que funcionam e interfaces que dá vontade de usar.',aNav:'Principal',aLang:'EN, ver em inglês',aHero:'Apresentação',aKnob:'Divisão entre design e código',aTab:'Navegação',nProj:'Projetos',nSobre:'Sobre',nCont:'Contato',nHome:'Início',dSub:'Interfaces com cara de marca, que dá vontade de usar.',cSub:'Sistemas que funcionam de verdade, do banco de dados ao deploy.',snipStatus:'aceitando projetos',hint:'passe o mouse',hintT:'arraste',role:'Desenvolvedor web e designer',status:'Aceitando projetos',cta1:'Ver projetos',cta2:'Falar comigo',
 pTitle:'Coisa real, rodando.',pSub:'Sistemas feitos para negócios de verdade, do primeiro rascunho ao deploy.',
 p1k:'Sistema comercial · Em produção',p1l:'O dia a dia de uma loja de cortinas e persianas sob medida, num sistema só.',p1d:'A Cazanotto, de João Pessoa, montava orçamento na mão e acompanhava pedido em planilha. Agora o vendedor calcula o orçamento pelas medidas na frente do cliente, e o pedido segue no sistema até a instalação.',p1a:'Orçamento calculado por medida e produto',p1b:'Cadastro e histórico de clientes',p1c:'Funil, agenda e indicadores',p1e:'Pedidos do aprovado até a instalação',priv:'🔒 Sistema privado do cliente',
-m1:'gastei 42 no mercado',m2:'Anotado ✅ R$ 42,00 em Mercado. Você já usou 61% do orçamento de alimentação deste mês.',m3:'posso comprar um tênis de 600?',m4:'Dá, mas parcelado em 3x fica mais leve com as contas que vencem dia 10. Quer que eu explique?',dMes:'Gastos do mês',c1:'Mercado',c2:'Transporte',c3:'Lazer',c4:'Contas',ill:'ilustração da interface',
-p2k:'Produto próprio · SaaS',p2l:'Controle de gastos pelo WhatsApp, com um painel pra ver pra onde o dinheiro vai.',p2d:'Você manda uma mensagem com o gasto e ele anota. No painel aparecem os gráficos. E antes de uma compra dá pra perguntar se vale a pena: a IA olha sua renda e seus gastos e diz se compensa comprar, parcelar e em quantas vezes.',p2a:'Registro de gastos por mensagem',p2b:'Painel web com gráficos',p2c:'IA que aconselha compras',p2e:'Assinaturas com Stripe',
-fT:'Eventos · Sessão Calourada',fX:'Exportar Excel',s1:'Eventos',s2:'Esportes',s3:'Lojinha',s4:'Bateria',r1:'Aluguel de som',r2:'Venda de ingressos',r3:'Decoração',cp:'✓ comprovante',
+ill:'telas do app, dados de exemplo',
+p2k:'Produto próprio · SaaS',p2l:'Controle de gastos pelo WhatsApp, com um painel pra ver pra onde o dinheiro vai.',p2d:'Você manda uma mensagem com o gasto e ele anota. No painel aparecem os gráficos. E antes de uma compra dá pra perguntar se vale a pena: a IA olha sua renda e seus gastos e diz se compensa comprar, parcelar e em quantas vezes.',p2a:'Registro de gastos por mensagem',p2b:'Painel web com gráficos',p2c:'IA que aconselha compras',p2e:'Assinaturas com Mercado Pago',
+
 p3k:'Gestão financeira · Atlética universitária',p3l:'As finanças de uma diretoria inteira, cada setor no seu quadrado.',p3d:'Cada diretor vê só o próprio setor, a tesouraria confere os lançamentos e só a presidência enxerga tudo. Todo gasto entra com comprovante, e cada sessão sai em Excel, pronta pra prestação de contas.',p3a:'Acesso por código, sem senha pra membros',p3b:'Cargos e permissões por setor',p3c:'Comprovante obrigatório em todo lançamento',p3e:'Gráficos e Excel por sessão',
 hTitle:'Como eu trabalho',hSub:'Primeiro eu entendo, depois eu desenho, e só então eu codifico.',h1:'Entendo o negócio',h1p:'Antes de abrir o editor, quero saber como a sua empresa funciona hoje e onde ela perde tempo.',h2:'Desenho a experiência',h2p:'Penso cada tela como designer: o que aparece primeiro, o que dá pra tirar e como fica bonito no celular.',h3:'Entrego funcionando',h3p:'Código limpo, publicado e pronto pra usar. E continuo por perto pra ajustar o que precisar.',
 aT1:'Metade designer,',aT2:'metade dev.',a1:'Sou o Júlio, tenho 21 anos e moro em Porto Velho. Faço um pouco de tudo: design, edição de vídeo e programação.',a2:'Aprendi TI por conta própria e foi assim que comecei a fazer sites, apps e painéis para empresas. O design me ensinou a pensar em quem vai usar. O código me deu o jeito de fazer isso funcionar.',a3:'No fim, é isso que eu entrego: sistema que resolve o problema e que dá gosto de abrir.',
@@ -486,9 +455,9 @@ cT:'Bora tirar seu projeto do papel?',cP:'Me chama no LinkedIn ou no Fiverr que 
 en:{title:'Júlio Daronco | Web developer and designer',desc:'Web developer and designer in Porto Velho, Brazil. Systems that work and interfaces people enjoy using.',aNav:'Main',aLang:'PT, ver em português',aHero:'Introduction',aKnob:'Divider between design and code',aTab:'Navigation',nProj:'Work',nSobre:'About',nCont:'Contact',nHome:'Home',dSub:'Interfaces with real personality, the kind people enjoy using.',cSub:'Systems that actually work, from the database to the deploy.',snipStatus:'open for projects',hint:'move your mouse',hintT:'drag',role:'Web developer and designer',status:'Open for projects',cta1:'See my work',cta2:'Get in touch',
 pTitle:'Real things, running.',pSub:'Systems built for real businesses, from the first sketch to the deploy.',
 p1k:'Sales system · In production',p1l:'Everything a custom curtain and blinds store does day to day, in one system.',p1d:'Cazanotto, from João Pessoa, used to price quotes by hand and track orders in spreadsheets. Now the salesperson builds the quote from the measurements right in front of the customer, and the order moves through the system until installation.',p1a:'Quotes priced by measurements and product',p1b:'Customer records and history',p1c:'Sales funnel, calendar and metrics',p1e:'Orders from approval to installation',priv:'🔒 Private client system',
-m1:'spent 42 at the grocery store',m2:'Logged ✅ R$ 42.00 in Groceries. You have used 61% of this month\'s food budget.',m3:'can I buy sneakers for 600?',m4:'You can, but splitting it into 3 payments is easier on the bills due on the 10th. Want me to explain?',dMes:'Spent this month',c1:'Groceries',c2:'Transport',c3:'Leisure',c4:'Bills',ill:'interface illustration',
-p2k:'My own product · SaaS',p2l:'Expense tracking through WhatsApp, with a dashboard that shows where the money goes.',p2d:'You send a message with the expense and it logs it. The dashboard shows the charts. And before buying something you can ask if it\'s worth it: the AI looks at your income and spending and tells you whether to buy, split it into installments, and how many.',p2a:'Expenses logged by message',p2b:'Web dashboard with charts',p2c:'AI that advises on purchases',p2e:'Subscriptions with Stripe',
-fT:'Events · Freshman party',fX:'Export to Excel',s1:'Events',s2:'Sports',s3:'Store',s4:'Drumline',r1:'Sound rental',r2:'Ticket sales',r3:'Decoration',cp:'✓ receipt',
+ill:'app screens, sample data',
+p2k:'My own product · SaaS',p2l:'Expense tracking through WhatsApp, with a dashboard that shows where the money goes.',p2d:'You send a message with the expense and it logs it. The dashboard shows the charts. And before buying something you can ask if it\'s worth it: the AI looks at your income and spending and tells you whether to buy, split it into installments, and how many.',p2a:'Expenses logged by message',p2b:'Web dashboard with charts',p2c:'AI that advises on purchases',p2e:'Subscriptions with Mercado Pago',
+
 p3k:'Financial management · University athletics club',p3l:'The finances of a whole board, each department in its own lane.',p3d:'Each director sees only their own department, the treasury reviews every entry and only the presidency sees everything. Every expense needs a receipt, and each session exports to Excel, ready for accountability.',p3a:'Code access, no password for members',p3b:'Roles and permissions by department',p3c:'Receipt required on every entry',p3e:'Charts and Excel per session',
 hTitle:'How I work',hSub:'First I understand, then I design, and only then I code.',h1:'I learn the business',h1p:'Before opening the editor, I want to know how your company works today and where it loses time.',h2:'I design the experience',h2p:'I approach every screen as a designer: what shows first, what can go, and how it looks on a phone.',h3:'I ship it working',h3p:'Clean code, deployed and ready to use. And I stay around to adjust whatever you need.',
 aT1:'Half designer,',aT2:'half dev.',a1:'I\'m Júlio, I\'m 21 and I live in Porto Velho, Brazil. I do a bit of everything: design, video editing and programming.',a2:'I taught myself tech, and that\'s how I started building websites, apps and dashboards for companies. Design taught me to think about who will use it. Code gave me the way to make it work.',a3:'In the end, that\'s what I deliver: systems that solve the problem and feel good to open.',

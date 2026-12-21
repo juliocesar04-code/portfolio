@@ -7,6 +7,7 @@ Portfólio pessoal de desenvolvedor web e designer. Site estático em um único 
 - `index.html`: o site inteiro. Cada seção tem seu próprio `<style>` logo antes do HTML dela, e o único `<script>` fica no fim do `<body>`.
 - `julio.webp`: foto recortada (fundo transparente, 650 × 1040).
 - `cazanotto.webp`: print do sistema da Cazanotto com dados de clientes ocultos.
+- `tesoureiro-painel.webp`, `tesoureiro-chat.webp`, `marreta-painel.webp` e `marreta-evento.webp`: telas reais dos dois apps, rodados fora do ar com dados de exemplo.
 - `og.jpg` (1200 × 630): prévia do link no WhatsApp/LinkedIn. Gerada a partir de `_og/og.html`: com `npx serve .` rodando, abra `/_og/og.html` numa janela de 1200 × 630 e capture a tela.
 - `favicon.svg` (monograma JD em traços) e os PNG `favicon-32.png` e `apple-touch-icon.png`, gerados por `_og/icons.html` (`renderIcons()`).
 - `robots.txt` e `sitemap.xml`. Se o site ganhar domínio próprio, troque o endereço neles, no `canonical`, nas `og:` e no JSON-LD do `<head>`.
@@ -29,8 +30,8 @@ Todo texto visível tem `data-i="chave"`. Os textos ficam no objeto `T` (`T.pt` 
 
 - Mobile first: confira em 375px e em 1440px antes de dar uma mudança por terminada.
 - Sem frameworks e sem build, a menos que o Júlio peça.
-- Não invente números, resultados ou depoimentos. As telas do Meu Tesoureiro e da Atlética Marreta são ilustrações, marcadas como "ilustração da interface".
-- Decidido em 19/12/2026: as ilustrações ficam. Não há print real possível sem expor dados: o painel do Meu Tesoureiro exige login pelo WhatsApp e mostra dados de usuários, a página de vendas dele usa só uma montagem de chat, e o sistema da Atlética Marreta é privado do cliente. Só troque por print se o Júlio mandar imagens já limpas na pasta `prints/` (fora do ar pelo `.vercelignore`).
+- Não invente números, resultados ou depoimentos. As telas do Meu Tesoureiro e da Atlética Marreta são dos apps de verdade, com dados de exemplo, e levam a etiqueta "telas do app, dados de exemplo".
+- Decidido em 21/12/2026: as ilustrações saíram e entraram telas reais com dados de exemplo. Para refazer, rode os apps longe do banco de produção e use só dados inventados.
 - Nada de dados reais de clientes em prints.
 
 ## Rodar e publicar

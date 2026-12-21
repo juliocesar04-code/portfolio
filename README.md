@@ -9,6 +9,8 @@ Site pessoal em HTML, CSS e JavaScript puro. Não tem framework nem etapa de bui
 | `index.html` | O site inteiro: estrutura, estilos e scripts |
 | `julio.webp` | Foto recortada usada na abertura |
 | `cazanotto.webp` | Print do sistema da Cazanotto, com os nomes dos clientes ocultos |
+| `tesoureiro-*.webp` | Telas do Meu Tesoureiro, com dados de exemplo |
+| `marreta-*.webp` | Telas do app da Atlética Marreta, com dados de exemplo |
 
 ## Rodar no computador
 
